@@ -172,7 +172,7 @@ DATA.questions.forEach((q,i)=>{
           if(parseFloat(words[m].dataset.start)<=ct) best=m, lo=m+1; else hi=m-1;}
         words.forEach(w=>w.classList.remove('cur'));
         if(best>=0 && ct<=parseFloat(words[best].dataset.end)+0.15)
-          words[best].classList.add('cur'), words[best].scrollIntoView({block:'nearest'});
+          words[best].classList.add('cur');
       });
     }
   });
